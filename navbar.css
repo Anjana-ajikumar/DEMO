@@ -1,0 +1,26 @@
+.navbar {
+    display: flex;
+    justify-content: center; /* centers the items */
+    background-color: #333;
+    list-style: none;
+    padding: 2;
+    margin: 0;
+}
+
+.navbar li {
+    margin: 0 20px; /* space between menu items */
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    background-color: #04AA6D;
+    border-radius: 5px;
+}

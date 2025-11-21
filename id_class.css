@@ -1,0 +1,35 @@
+/* Element selector — applies to all h2 */
+h2 {
+    text-align: center;
+    color: white;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+/* Class selectors */
+.vegetable {
+    background-color: green;
+}
+.fruit {
+    background-color: orange;
+}
+/* Multiple classes together */
+.organic {
+    border: 3px solid yellow;
+}
+/* ID selectors */
+#mainHeading {
+    text-align: center;
+    color: darkblue;
+    background-color: lightgray;
+    padding: 15px;
+    border-radius: 8px;
+}
+/* Individual item ID examples (optional) */
+#item4 {
+    background-color: crimson; /* Apple - special styling */
+}
+#item7 {
+    font-style: italic; /* Carrot - emphasize */
+}

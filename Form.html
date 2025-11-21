@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>LEARN HTML</title>
+    </head>
+    <body>
+     <h1>HTML FORMS</h1>
+    <div style="background-color: rgb(50, 137, 50);">
+     <form>
+        <h1>Registration Form</h1>
+        <label for="fname">First Name: </label>
+        <input type="text" name="fname" id="fname">
+        <label for="lname">Last Name: </label>
+        <input type="text" name="lname" id="lname">
+        <br>
+        <label for="email">Email: </label>
+        <input type="email" name="email" id="email">
+        <br>
+        <div style="background-color: rgb(134, 76, 188);">
+            <h3>Gender</h3>
+            <input type="radio" name="gender" id="male">
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="female">
+            <label for="female">Female</label>
+            <input type="radio" name="gender" id="other">
+            <label for="other">Other</label>
+        </div>
+        <div style="background-color: rgb(176, 78, 78);">
+            <h3>Hobbies</h3>
+            <input type="checkbox" name="game" id="cricket">
+            <label for="cricket">Cricket</label>
+            <input type="checkbox" name="game" id="football">
+            <label for="football">Football</label>
+            <input type="checkbox" name="game" id="tennis">
+            <label for="tennis">Tennis</label>
+        </div>
+        <div style="background-color: rgb(50, 50, 203);">
+            <h3>State</h3>
+            <label for="state">State</label>
+            <select name="state" id="state">
+                <option value="select">Select</option>
+                <option value="kerala">Kerala</option>
+                <option value="tamilnadu">Tamilnadu</option>
+                <option value="karnataka">Karnataka</option>
+            </select>
+        </div>
+        <div>
+            <h3>Address</h3>
+            <label for="address">Address</label><br>
+            <textarea name="address" id="address"cols="50"rows="5"></textarea>
+        </div>
+        <div style="background-color: darkcyan;">
+            <h3>Upload Photo: </h3>
+            <label for="photo">Upload</label>
+            <input type="file" name="photo" id="photo">
+            <br><br>
+            <input type="button" value="Register">
+        </div>
+     
+    </form>
+    </div>
+    </body>
+</html>

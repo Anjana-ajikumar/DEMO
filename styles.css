@@ -1,0 +1,20 @@
+body{
+    background-color: cadetblue;
+}
+h4{
+    background-color: #192816;
+    color: rgb(20, 20, 14);
+}
+h5{
+    background-color:hsl(300, 68%, 27%) ;
+    color : hsla(254, 94%, 27%, 0.5)
+}
+h6{ 
+    background-color: rgba(189, 131, 17,0.9);
+}
+p{
+    background-color: red;
+}
+blockquote{
+    background-color: chartreuse;
+}
